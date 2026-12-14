@@ -1,5 +1,4 @@
-# 💫 About Me:
-Hello There!<br>I am Krishnendu Basu<br><br>
+
 
 
 ## 🌐 Socials:
